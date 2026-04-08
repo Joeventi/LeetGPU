@@ -1,0 +1,46 @@
+#
+# Build outputs
+#
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.exp
+
+#
+# CUDA / GPU tooling outputs (common)
+#
+*.ptx
+*.cubin
+*.fatbin
+*.nvvp
+*.prof
+*.qdrep
+*.qdstrm
+
+#
+# IDE / editor
+#
+.vscode/
+.idea/
+
+#
+# OS cruft
+#
+Thumbs.db
+Desktop.ini
+
+#
+# Local folders that often contain generated artifacts
+#
+build/
+bin/
+out/
+dist/
